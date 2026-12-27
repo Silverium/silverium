@@ -14,6 +14,10 @@ Check them out at my portfolio site [www.soldeplata.dev](https://www.soldeplata.
 
 ## Articles
 
+Competing with AI on speed is pointless. What counts is knowing your domain and using AI to multiply your work.
+
+Read more in my article [A software engineer can't compete against AI. What the future holds](https://dev.to/silverium/a-software-engineer-cant-compete-against-ai-what-the-future-holds-3pgc)
+
 I strongly believe that team work is essential to succeed as a developer.
 
 Find my thoughts in my article [Unlocking Developer Teamwork: Proven Strategies for Success](https://dev.to/silverium/a-team-player-approach-416a)

@@ -47,11 +47,23 @@ export const social: Link[] = [
 	{ label: "GitHub", href: "https://github.com/silverium", kind: "github" },
 ];
 
-const article = {
+type Article = {
+	title: string;
+	href: string;
+	/** Language the article is written in */
+	lang: Locale;
+};
+
+const aiArticle: Article = {
+	title: "A software engineer can't compete against AI. What the future holds",
+	href: "https://dev.to/silverium/a-software-engineer-cant-compete-against-ai-what-the-future-holds-3pgc",
+	lang: "en",
+};
+
+const teamworkArticle: Article = {
 	title: "Unlocking Developer Teamwork: Proven Strategies for Success",
 	href: "https://dev.to/silverium/a-team-player-approach-416a",
-	/** Language the article is written in */
-	lang: "en" as Locale,
+	lang: "en",
 };
 
 type AboutCopy = {
@@ -60,7 +72,7 @@ type AboutCopy = {
 	photoAlt: string;
 	bio: string[];
 	principles: { quote: string; author?: string }[];
-	writing: (typeof article & { intro: string })[];
+	writing: (Article & { intro: string })[];
 	contact: { title: string; links: Link[] };
 };
 
@@ -98,7 +110,12 @@ export const aboutCopy: Record<Locale, AboutCopy> = {
 		],
 		writing: [
 			{
-				...article,
+				...aiArticle,
+				intro:
+					"Competing with AI on speed is pointless. What counts is knowing your domain and using AI to multiply your work.",
+			},
+			{
+				...teamworkArticle,
 				intro:
 					"I strongly believe teamwork is essential to succeed as a developer.",
 			},
@@ -133,7 +150,12 @@ export const aboutCopy: Record<Locale, AboutCopy> = {
 		],
 		writing: [
 			{
-				...article,
+				...aiArticle,
+				intro:
+					"Competir con la IA en velocidad no tiene sentido. Lo que cuenta es conocer tu campo y usar la IA para multiplicar tu trabajo.",
+			},
+			{
+				...teamworkArticle,
 				intro:
 					"Creo firmemente que el trabajo en equipo es esencial para triunfar en el desarrollo de software.",
 			},
@@ -168,7 +190,12 @@ export const aboutCopy: Record<Locale, AboutCopy> = {
 		],
 		writing: [
 			{
-				...article,
+				...aiArticle,
+				intro:
+					"Competir com a IA em velocidade não faz sentido. O que conta é conhecer a sua área e usar a IA para multiplicar o seu trabalho.",
+			},
+			{
+				...teamworkArticle,
 				intro:
 					"Acredito muito que o trabalho em equipe é essencial para ter sucesso no desenvolvimento de software.",
 			},
